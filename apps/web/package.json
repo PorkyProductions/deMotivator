@@ -28,7 +28,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"autoprefixer": "^10.7.0",
 		"browserslist-useragent-regexp": "^4.1.4",
-		"eslint": "^10.15.0",
+		"eslint": "^10.16.0",
 		"firebase-tools": "^15.37.0",
 		"postcss": "^8.5.33",
 		"rollup-plugin-visualizer": "^7.3.0",
