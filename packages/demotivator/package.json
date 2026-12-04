@@ -30,7 +30,7 @@
 	},
 	"homepage": "https://demotivator.web.app",
 	"devDependencies": {
-		"@types/lodash": "^4.17.27",
+		"@types/lodash": "^4.17.28",
 		"eslint": "^10.16.0",
 		"eslint-plugin-n": "^18.5.0",
 		"eslint-plugin-promise": "^7.3.0",
