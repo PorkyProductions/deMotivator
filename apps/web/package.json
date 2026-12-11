@@ -35,7 +35,7 @@
 		"sass": "^1.108.2",
 		"serve": "^14.2.8",
 		"svelte": "^5.55.5",
-		"svelte-preprocess": "^6.0.5",
+		"svelte-preprocess": "^6.0.6",
 		"tailwindcss": "^4.3.5",
 		"terser": "^5.51.4",
 		"typescript": "^7.0.2",
