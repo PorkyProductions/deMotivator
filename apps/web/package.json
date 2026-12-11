@@ -23,7 +23,7 @@
 		"push": "npx firebase-tools deploy"
 	},
 	"devDependencies": {
-		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@tailwindcss/vite": "^4.3.5",
 		"autoprefixer": "^10.7.1",
