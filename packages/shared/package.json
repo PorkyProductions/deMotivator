@@ -14,7 +14,7 @@
 	"devDependencies": {
 		"@types/lodash": "^4.17.28",
 		"eslint": "^10.17.0",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	},
 	"dependencies": {
 		"lodash": "^4.17.23"
