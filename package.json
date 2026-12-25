@@ -24,7 +24,7 @@
 		"@typescript-eslint/parser": "^8.77.0",
 		"eslint": "^10.17.0",
 		"eslint-plugin-svelte": "^3.24.1",
-		"globals": "^17.15.0",
+		"globals": "^17.15.1",
 		"svelte-eslint-parser": "^1.13.0",
 		"turbo": "^2.11.17"
 	},
